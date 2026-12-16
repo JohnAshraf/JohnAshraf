@@ -15,4 +15,4 @@ I work with data: SQL databases, Python analysis, and statistics for biological 
 * Honest evaluation: hold-out sets, cross-validation, and reporting when something did not help
 * Clear documentation of what was corrected and why
 
-*Add your preferred contact links here (LinkedIn, email).*
+*LinkedIn*inkedin.com/in/johnashraf95
